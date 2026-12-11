@@ -58,9 +58,9 @@ sql-data-warehouse-project/
 └── 04_tests/               checks the quality of the silver and gold data
 ```
 
-The project reads the six files from `C:\sql\dwh_project\01_datasets\`. 
+The project reads the six files from `C:\sql\dwh_project\datasets\`. 
 
-The sketches of the whole project: [Project_Notes_Sketches.pdf](02_docs/Project_Notes_Sketches.pdf). The quality checks: [quality_checks_silver.sql](04_tests/quality_checks_silver.sql) and [quality_checks_gold.sql](04_tests/quality_checks_gold.sql).
+The sketches of the whole project: [Project_Notes_Sketches.pdf](docs/Project_Notes_Sketches.pdf). The quality checks: [quality_checks_silver.sql](tests/quality_checks_silver.sql) and [quality_checks_gold.sql](tests/quality_checks_gold.sql).
 
 </details>
 
